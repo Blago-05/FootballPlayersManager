@@ -1,0 +1,10 @@
+out/
+*.class
+.vscode/
+.idea/
+*.log
+.env
+Thumbs.db
+.DS_Store
+lib/*.jar
+lib/*.dll

@@ -1,0 +1,1 @@
+SELECT * FROM FootballDB.dbo.Players;
